@@ -42,3 +42,7 @@ Arabic (native), English (excellent).
 ## What this repo is for
 
 This is my portfolio home. I will add network and Azure notes, checklists and scripts here as I work on them.
+
+## Projects
+
+- [azure-az104-labs](https://github.com/mohamad-chahine/azure-az104-labs): hands-on Azure labs (resource group, VNet with NSG, VM and storage account) built with Azure CLI, PowerShell and Bicep.
